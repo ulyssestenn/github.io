@@ -4,19 +4,19 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Free Books for Amazon Alexa Tablets | Guten</title>
-  <meta name="description" content="Discover 70,000+ free classic ebooks with Guten on compatible Amazon Alexa Tablets. Read offline, take notes, highlight, or upgrade to read aloud. Find Guten on Google Play." />
+  <meta name="description" content="Discover 70,000+ free classic ebooks with Guten on compatible Amazon Alexa Tablets. Read offline, take notes, highlight, or upgrade to read aloud. Get Guten free on Google Play." />
   <meta name="robots" content="index, follow, max-image-preview:large" />
   <link rel="canonical" href="https://ulix.app/guten/alexa-tablet/" />
   <meta name="theme-color" content="#0F0E0C" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Ulix" />
   <meta property="og:title" content="Free Books for Amazon Alexa Tablets | Guten" />
-  <meta property="og:description" content="Discover 70,000+ free classic ebooks with Guten on compatible Amazon Alexa Tablets. Read offline, take notes, highlight, or upgrade to read aloud. Find Guten on Google Play." />
+  <meta property="og:description" content="Discover 70,000+ free classic ebooks with Guten on compatible Amazon Alexa Tablets. Read offline, take notes, highlight, or upgrade to read aloud. Get Guten free on Google Play." />
   <meta property="og:url" content="https://ulix.app/guten/alexa-tablet/" />
   <meta property="og:image" content="https://ulix.app/assets/guten/gutenshare.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Free Books for Amazon Alexa Tablets | Guten" />
-  <meta name="twitter:description" content="Discover 70,000+ free classic ebooks with Guten on compatible Amazon Alexa Tablets. Read offline, take notes, highlight, or upgrade to read aloud. Find Guten on Google Play." />
+  <meta name="twitter:description" content="Discover 70,000+ free classic ebooks with Guten on compatible Amazon Alexa Tablets. Read offline, take notes, highlight, or upgrade to read aloud. Get Guten free on Google Play." />
   <meta name="twitter:image" content="https://ulix.app/assets/guten/gutenshare.jpg" />
   <link rel="icon" href="/icons/favicon.ico" sizes="any" />
   <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32x32.png" />
@@ -36,7 +36,7 @@
       "@id": "https://ulix.app/guten/alexa-tablet/#webpage",
       "url": "https://ulix.app/guten/alexa-tablet/",
       "name": "Free Books for Amazon Alexa Tablets | Guten",
-      "description": "Discover 70,000+ free classic ebooks with Guten on compatible Amazon Alexa Tablets. Read offline, take notes, highlight, or upgrade to read aloud. Find Guten on Google Play.",
+      "description": "Discover 70,000+ free classic ebooks with Guten on compatible Amazon Alexa Tablets. Read offline, take notes, highlight, or upgrade to read aloud. Get Guten free on Google Play.",
       "inLanguage": "en-US",
       "isPartOf": {
         "@id": "https://ulix.app/#website"
@@ -218,6 +218,18 @@
       .alexa-final .alexa-actions { align-items: center; }
       .alexa-art__screens { gap: 10px; }
     }
+    .book-shelf { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:28px 20px; padding:0; margin:32px 0; list-style:none; }
+    .book-shelf a { display:block; text-decoration:none; color:var(--ink); }
+    .book-shelf img { width:100%; aspect-ratio:2/3; object-fit:contain; object-position:bottom; }
+    .book-shelf cite { display:block; margin-top:14px; font:500 20px/1.2 var(--serif); }
+    .book-shelf span { display:block; margin-top:5px; color:var(--muted); font-size:14px; line-height:1.4; }
+    .book-shelf a:hover cite, .more-books summary { color:var(--gold); }
+    .more-books summary { cursor:pointer; padding:12px 0; width:fit-content; }
+    #books, #install { scroll-margin-top:85px; }
+    #voice-demo { border-top:1px solid var(--rule); margin-top:24px; padding-top:8px; }
+    #voice-demo button { cursor:pointer; margin-top:14px; border:0; font:600 15px var(--sans); }
+    @media(max-width:950px) { .book-shelf { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+    @media(max-width:560px) { .book-shelf { grid-template-columns:repeat(2,minmax(0,1fr)); } }
   </style>
 </head>
 <body class="alexa-page">
@@ -227,7 +239,7 @@
     <div class="container container--wide site-header__inner">
       <a href="/" class="site-brand"><img src="/icons/favicon.png" alt="" class="site-brand__logo" width="64" height="64" /><span class="site-brand__name">ULIX</span></a>
       <nav class="site-nav" aria-label="Primary"><a href="/" class="site-nav__link">Home</a><a href="/apps.html" class="site-nav__link">Apps</a><a href="/blog.html" class="site-nav__link">Blog</a><a href="/about.html" class="site-nav__link">About</a><a href="/contact.html" class="site-nav__link">Contact</a></nav>
-      <div class="site-header__actions"><button id="u-menu-btn" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="u-mobile"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg></button><a href="https://play.google.com/store/apps/details?id=com.bhunt.guten" target="_blank" rel="noopener" class="btn btn--primary btn--header">Get Guten →</a></div>
+      <div class="site-header__actions"><button id="u-menu-btn" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="u-mobile"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg></button><a href="https://play.google.com/store/apps/details?id=com.bhunt.guten&amp;referrer=utm_source%3Dulix.app%26utm_medium%3Dreferral%26utm_campaign%3Dalexa_tablet" target="_blank" rel="noopener" class="btn btn--primary btn--header">Get Guten →</a></div>
     </div>
   </header>
 
@@ -240,10 +252,10 @@
       <div class="alexa-shell alexa-hero__grid">
         <div>
           <div class="alexa-product"><img src="/icons/guten.png" width="128" height="128" alt="" /> Guten · Classic Ebook Reader</div>
-          <h1>Free classic books for your <em>Alexa Tablet.</em></h1>
-          <p class="alexa-lead">Discover a lifetime of reading in Guten. Browse more than 70,000 free books from Project Gutenberg, build your own library, and read without ads or a subscription.</p>
+          <h1>Unlock <em>70,000+ free books</em> on your Alexa Tablet.</h1>
+          <p class="alexa-lead">Start with Sherlock Holmes or Elizabeth Bennet. With Guten, you can download classics from Project Gutenberg and read offline. No ads, no subscription, no Guten account.</p>
           <div class="alexa-actions">
-            <a class="alexa-cta" href="https://play.google.com/store/apps/details?id=com.bhunt.guten">Find Guten on Google Play</a>
+            <a class="alexa-cta" href="https://play.google.com/store/apps/details?id=com.bhunt.guten&amp;referrer=utm_source%3Dulix.app%26utm_medium%3Dreferral%26utm_campaign%3Dalexa_tablet">Get Guten free on Google Play</a>
             <a class="alexa-link" href="#install">How to install</a>
           </div>
           <p class="alexa-note">For the new Android-based Amazon Alexa Tablets with Google Play, subject to device compatibility. Optional Premium adds text-to-speech read-aloud.</p>
@@ -263,13 +275,96 @@
       <li><strong>No ads</strong> Just books</li>
       <li><strong>No account</strong> For Guten</li>
     </ul>
+    <section class="alexa-section alexa-shell" id="books">
+      <h2>Which will you <em>read first?</em></h2>
+      <p class="alexa-intro">Choose a cover to open the book on Project Gutenberg. To save it for offline reading, share the book link with Guten or search for the title in the app.</p>
+        <ul class="book-shelf">
+          <li><a href="https://www.gutenberg.org/ebooks/1342">
+            <img src="/assets/guten/covers/1342.jpg" alt="" width="200" height="300" loading="lazy" decoding="async" />
+            <cite>Pride and Prejudice</cite><span>Jane Austen</span>
+          </a></li>
+          <li><a href="https://www.gutenberg.org/ebooks/1661">
+            <img src="/assets/guten/covers/1661.jpg" alt="" width="200" height="300" loading="lazy" decoding="async" />
+            <cite>The Adventures of Sherlock Holmes</cite><span>Arthur Conan Doyle</span>
+          </a></li>
+          <li><a href="https://www.gutenberg.org/ebooks/120">
+            <img src="/assets/guten/covers/120.jpg" alt="" width="200" height="300" loading="lazy" decoding="async" />
+            <cite>Treasure Island</cite><span>Robert Louis Stevenson</span>
+          </a></li>
+          <li><a href="https://www.gutenberg.org/ebooks/84">
+            <img src="/assets/guten/covers/84.jpg" alt="" width="200" height="300" loading="lazy" decoding="async" />
+            <cite>Frankenstein</cite><span>Mary Shelley</span>
+          </a></li>
+          <li><a href="https://www.gutenberg.org/ebooks/17396">
+            <img src="/assets/guten/covers/17396.jpg" alt="" width="200" height="300" loading="lazy" decoding="async" />
+            <cite>The Secret Garden</cite><span>Frances Hodgson Burnett</span>
+          </a></li>
+          <li><a href="https://www.gutenberg.org/ebooks/2680">
+            <img src="/assets/guten/covers/2680.jpg" alt="" width="200" height="300" loading="lazy" decoding="async" />
+            <cite>Meditations</cite><span>Marcus Aurelius</span>
+          </a></li>
+        </ul>
+      <details class="more-books">
+        <summary>Explore 12 more classics</summary>
+        <ul class="book-shelf">
+          <li><a href="https://www.gutenberg.org/ebooks/1184">
+            <img src="/assets/guten/covers/1184.jpg" alt="" width="200" height="300" loading="lazy" decoding="async" />
+            <cite>The Count of Monte Cristo</cite><span>Alexandre Dumas</span>
+          </a></li>
+          <li><a href="https://www.gutenberg.org/ebooks/155">
+            <img src="/assets/guten/covers/155.jpg" alt="" width="200" height="300" loading="lazy" decoding="async" />
+            <cite>The Moonstone</cite><span>Wilkie Collins</span>
+          </a></li>
+          <li><a href="https://www.gutenberg.org/ebooks/1260">
+            <img src="/assets/guten/covers/1260.jpg" alt="" width="200" height="300" loading="lazy" decoding="async" />
+            <cite>Jane Eyre</cite><span>Charlotte Brontë</span>
+          </a></li>
+          <li><a href="https://www.gutenberg.org/ebooks/35">
+            <img src="/assets/guten/covers/35.jpg" alt="" width="200" height="300" loading="lazy" decoding="async" />
+            <cite>The Time Machine</cite><span>H. G. Wells</span>
+          </a></li>
+          <li><a href="https://www.gutenberg.org/ebooks/11">
+            <img src="/assets/guten/covers/11.jpg" alt="" width="200" height="300" loading="lazy" decoding="async" />
+            <cite>Alice’s Adventures in Wonderland</cite><span>Lewis Carroll</span>
+          </a></li>
+          <li><a href="https://www.gutenberg.org/ebooks/1497">
+            <img src="/assets/guten/covers/1497.jpg" alt="" width="200" height="300" loading="lazy" decoding="async" />
+            <cite>The Republic</cite><span>Plato</span>
+          </a></li>
+          <li><a href="https://www.gutenberg.org/ebooks/164">
+            <img src="/assets/guten/covers/164.jpg" alt="" width="200" height="300" loading="lazy" decoding="async" />
+            <cite>Twenty Thousand Leagues Under the Sea</cite><span>Jules Verne</span>
+          </a></li>
+          <li><a href="https://www.gutenberg.org/ebooks/583">
+            <img src="/assets/guten/covers/583.jpg" alt="" width="200" height="300" loading="lazy" decoding="async" />
+            <cite>The Woman in White</cite><span>Wilkie Collins</span>
+          </a></li>
+          <li><a href="https://www.gutenberg.org/ebooks/2554">
+            <img src="/assets/guten/covers/2554.jpg" alt="" width="200" height="300" loading="lazy" decoding="async" />
+            <cite>Crime and Punishment</cite><span>Fyodor Dostoevsky</span>
+          </a></li>
+          <li><a href="https://www.gutenberg.org/ebooks/36">
+            <img src="/assets/guten/covers/36.jpg" alt="" width="200" height="300" loading="lazy" decoding="async" />
+            <cite>The War of the Worlds</cite><span>H. G. Wells</span>
+          </a></li>
+          <li><a href="https://www.gutenberg.org/ebooks/45">
+            <img src="/assets/guten/covers/45.jpg" alt="" width="200" height="300" loading="lazy" decoding="async" />
+            <cite>Anne of Green Gables</cite><span>L. M. Montgomery</span>
+          </a></li>
+          <li><a href="https://www.gutenberg.org/ebooks/132">
+            <img src="/assets/guten/covers/132.jpg" alt="" width="200" height="300" loading="lazy" decoding="async" />
+            <cite>The Art of War</cite><span>Sun Tzu</span>
+          </a></li>
+        </ul>
+      </details>
+    </section>
     <section id="install" class="alexa-section alexa-install">
       <div class="alexa-shell">
         <h2>How to get Guten on your Amazon Alexa Tablet</h2>
         <p class="alexa-intro">The new Alexa Tablet 8, Alexa Tablet 11, and Alexa Tablet 12 Pro run Android and include Google Play. No sideloading is needed for apps available to your device in the store.</p>
         <ol class="alexa-steps">
           <li><h3>Open Google Play</h3><p>On your Alexa Tablet, open the Play Store and sign in to Google if prompted.</p></li>
-          <li><h3>Find Guten</h3><p>Search for <strong>Guten - Classic Ebook Reader</strong> by Ulix LLC, or <a href="https://play.google.com/store/apps/details?id=com.bhunt.guten">open the store listing</a>. If Install is available, tap it.</p></li>
+          <li><h3>Find Guten</h3><p>Search for <strong>Guten - Classic Ebook Reader</strong> by Ulix LLC, or <a href="https://play.google.com/store/apps/details?id=com.bhunt.guten&amp;referrer=utm_source%3Dulix.app%26utm_medium%3Dreferral%26utm_campaign%3Dalexa_tablet">open the store listing</a>. If Install is available, tap it.</p></li>
           <li><h3>Download your first book</h3><p>Open Guten, search for a title or author, and download a classic. Your book will be ready to read offline.</p></li>
         </ol>
         <p class="alexa-note">These steps apply to the new Alexa Tablet line, not older Fire OS tablets or Kindle e-readers. Google Play determines availability for your model, account and region. <a href="https://www.aboutamazon.com/news/devices/new-amazon-alexa-tablets-alexa-plus">Read Amazon’s announcement about Google Play support.</a></p>
@@ -277,8 +372,8 @@
     </section>
     <section class="alexa-section">
       <div class="alexa-shell">
-        <h2>A whole library, <em>not another subscription.</em></h2>
-        <p class="alexa-intro">Read Austen, Dickens, Dostoevsky, Plato, Shakespeare, and thousands more. Guten brings Project Gutenberg's catalog and a dedicated reading experience together in one app.</p>
+        <h2>Do I need <em>Kindle Unlimited?</em></h2>
+        <p class="alexa-intro">No. Keep the Kindle app for books you already own and use Guten for free classics. Project Gutenberg downloads have no due dates. You can take a year to finish <cite>The Count of Monte Cristo</cite> and still come back for the last chapter.</p>
         <div class="alexa-feature-grid">
           <article class="alexa-feature"><h3>Find a classic</h3><p>Search by title or author, browse the catalog and download books directly to your library.</p></article>
           <article class="alexa-feature"><h3>Read comfortably</h3><p>Choose your font size, spacing, and light, dark or sepia theme. Keep reading without Wi-Fi after downloading.</p></article>
@@ -289,15 +384,20 @@
     <section class="alexa-section">
       <div class="alexa-shell alexa-listen">
         <div>
-          <h2>Listen when you would rather <em>not read.</em></h2>
-          <p>With Guten Premium, turn your downloaded books into a text-to-speech listening experience. Pick up from your current reading position, listen while you cook or get ready for bed, and return to the text whenever you like.</p>
+          <h2>Read over coffee. <em>Listen while you cook.</em></h2>
+          <p>Tap a passage and let Guten Premium read from there. Leave the book playing in the background, then return to the page when you have a moment.</p>
           <ul>
             <li>Adjustable playback speed (0.5×–3×)</li>
             <li>Automatic advance and background playback</li>
             <li>Uses available Android text-to-speech voices</li>
           </ul>
-          <p class="alexa-premium">Optional one-time in-app purchase · No subscription</p>
-          <p class="alexa-note">Read Aloud uses text-to-speech rather than professionally narrated audiobooks; it is not an Alexa or Audible integration.</p>
+          <p class="alexa-premium">Unlock Read Aloud with one purchase. No monthly fee or listening credits.</p>
+          <p class="alexa-note">Guten uses Android text-to-speech. Voices vary by device. Read Aloud works independently of Alexa and Audible.</p>
+          <div id="voice-demo" hidden>
+            <p><q id="sample">It is a truth universally acknowledged, that a single man in possession of a good fortune, must be in want of a wife.</q> — Jane Austen, <cite>Pride and Prejudice</cite></p>
+            <button class="alexa-cta" type="button">Listen to a sample</button>
+            <p class="alexa-note" role="status">This preview uses a local browser voice. Your voice in Guten may differ.</p>
+          </div>
         </div>
         <figure><img src="/assets/screenshots/guten/read_aloud.webp" alt="Guten Premium read-aloud playback controls" width="1080" height="2121" loading="lazy" decoding="async" /></figure>
       </div>
@@ -305,6 +405,7 @@
     <section class="alexa-section" id="faq">
       <div class="alexa-shell">
         <h2>Questions about reading on Alexa Tablets</h2>
+        <p class="alexa-intro"><a class="alexa-link" href="/knowledge/free-books-alexa-tablet/">How to get free books on your new Amazon Alexa Tablet →</a></p>
         <div class="alexa-faq">
           <details><summary>Can I install Guten on an Amazon Alexa Tablet?</summary><p>The new Amazon Alexa Tablet 8, Alexa Tablet 11 and Alexa Tablet 12 Pro run Android and include the Google Play Store. Guten is listed on Google Play. Open its store listing on your tablet to confirm device compatibility and availability in your country.</p></details>
           <details><summary>Does this work on older Amazon Fire tablets or Kindle e-readers?</summary><p>These instructions are for the new Android-based Amazon Alexa Tablets with Google Play, not older Fire OS tablets or Kindle e-readers. Guten is distributed through Google Play.</p></details>
@@ -318,7 +419,7 @@
     <section class="alexa-section alexa-final">
       <div class="alexa-shell">
         <h2>Your next great book is <em>free.</em></h2>
-        <div class="alexa-actions"><a class="alexa-cta" href="https://play.google.com/store/apps/details?id=com.bhunt.guten">Find Guten on Google Play</a><a class="alexa-link" href="/guten/">Explore all Guten features</a></div>
+        <div class="alexa-actions"><a class="alexa-cta" href="https://play.google.com/store/apps/details?id=com.bhunt.guten&amp;referrer=utm_source%3Dulix.app%26utm_medium%3Dreferral%26utm_campaign%3Dalexa_tablet">Get Guten free on Google Play</a><a class="alexa-link" href="/guten/">Explore all Guten features</a></div>
       </div>
     </section>
     <div class="alexa-shell alexa-legal">
@@ -329,5 +430,48 @@
   <footer class="site-footer"><div class="container"><div class="site-footer__grid"><div class="site-footer__brand"><img src="/icons/favicon.png" alt="" width="32" height="32" style="border-radius:0.5rem" loading="lazy" decoding="async" /><div><div class="site-footer__brand-name">ULIX</div><p class="site-footer__tag">Precision tools for modern odysseys.</p></div></div><div class="site-footer__links"><a href="/apps.html">Apps</a><a href="/blog.html">Blog</a><a href="/support.html">Support</a><a href="/about.html">About</a><a href="/contact.html">Contact</a><a href="/terms.html">Terms</a><a href="/privacy.html">Privacy</a><a href="/gutenprivacy.html">Guten Privacy</a></div><div><form action="https://buttondown.com/api/emails/embed-subscribe/ulix" method="post" target="bd-subscribe" class="newsletter" aria-label="Email signup"><label for="nl-email" class="newsletter__label">Get product updates</label><div class="newsletter__row"><input id="nl-email" class="newsletter__input" type="email" name="email" placeholder="you@example.com" /><button class="btn btn--secondary">Subscribe</button></div></form><div class="site-footer__copyright">© 2026 Ulix LLC. All rights reserved.</div></div></div></div></footer>
 
   <script src="/assets/ulix.js" defer></script>
+  <script>
+    (() => {
+      const synth = window.speechSynthesis;
+      if (!synth || !window.SpeechSynthesisUtterance) return;
+      const demo = document.querySelector('#voice-demo');
+      const button = demo.querySelector('button');
+      const status = demo.querySelector('[role=status]');
+      const note = status.textContent;
+      const voice = () => synth.getVoices().find(v => v.localService && /^en(-|$)/i.test(v.lang));
+      const refresh = () => { demo.hidden = !voice(); };
+      synth.addEventListener('voiceschanged', refresh);
+      refresh();
+      let active;
+      function reset() {
+        active = null;
+        button.textContent = 'Listen to a sample';
+      }
+      function stop() {
+        if (!active) return;
+        reset();
+        synth.cancel();
+      }
+      button.addEventListener('click', () => {
+        if (active) return stop();
+        const selected = voice();
+        if (!selected) return refresh();
+        const sample = new SpeechSynthesisUtterance(document.querySelector('#sample').textContent);
+        sample.voice = selected;
+        sample.lang = selected.lang;
+        sample.onend = () => { if (active === sample) reset(); };
+        sample.onerror = () => {
+          if (active !== sample) return;
+          reset();
+          status.textContent = 'This browser could not play the sample.';
+        };
+        active = sample;
+        status.textContent = note;
+        button.textContent = 'Stop sample';
+        synth.speak(sample);
+      });
+      window.addEventListener('pagehide', stop);
+    })();
+  </script>
 </body>
 </html>
