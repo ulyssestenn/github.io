@@ -754,3 +754,19 @@
   .home-page .reader-card__phone { width: 104px; height: 212px; }
   .home-page .reader-card__actions { gap: 14px; }
 }
+
+.home-page .archive-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.12fr);
+  align-items: center;
+  gap: clamp(28px, 5vw, 72px);
+}
+.home-page .archive-feature img { width: 100%; height: auto; border-radius: 12px; }
+.home-page .archive-feature h2 { margin: 20px 0 16px; }
+.home-page .archive-feature p { color: var(--muted); line-height: 1.6; }
+.home-page .archive-feature ul { display: grid; gap: 12px; margin: 24px 0 32px; }
+.home-page .archive-feature li a { color: var(--accent); text-decoration: underline; text-underline-offset: 4px; }
+@media (max-width: 850px) {
+  .home-page .archive-feature { grid-template-columns: minmax(0, 1fr); }
+  .home-page .archive-feature img { max-height: 400px; object-fit: cover; }
+}
