@@ -33,6 +33,24 @@
     link.setAttribute('href', knowledgeHref);
   });
 
+  // Older static pages share this navigation, including the mobile drawer.
+  document.querySelectorAll('.site-header .site-nav, #u-mobile .drawer__list').forEach(function (nav) {
+    if (nav.querySelector('a[href="/ulixcortex/"]')) return;
+    var mobile = nav.classList.contains('drawer__list');
+    var link = document.createElement('a');
+    link.href = '/ulixcortex/';
+    link.textContent = 'Cortex';
+    link.className = mobile ? 'drawer__link' : 'site-nav__link';
+    var item = link;
+    if (mobile) {
+      link.setAttribute('data-close', '');
+      item = document.createElement('li');
+      item.appendChild(link);
+    }
+    var about = nav.querySelector('a[href$="about.html"]');
+    nav.insertBefore(item, about ? (mobile ? about.parentNode : about) : null);
+  });
+
   if (window.location.pathname.indexOf('/knowledge/') === 0) {
     var action = document.querySelector('.site-header__actions .btn--header');
     if (action && (action.textContent || '').trim().toLowerCase().indexOf('knowledge') === 0) {
